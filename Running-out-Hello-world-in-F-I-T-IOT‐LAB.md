@@ -1,0 +1,32 @@
+# Hello world
+This is the simple Hello World application in RIOT of examples. But since we have our own environment setup and scripts set to run the sense project, it is good to start with the Hello World tutorial first.
+
+## Login to FIT IOT-LAB
+First, create an account and ensure you have access to the FIT IOT-Lab ssh frontend. If you don't know about FIT IOT-Lab checkout their design here.
+https://www.iot-lab.info/docs/getting-started/design/
+
+SSH access
+Use this link setup ssh access to IOT Lab https://www.iot-lab.info/docs/getting-started/ssh-access/
+
+## Cloning
+Just to make it simple clone this repository in the home folder of the IOT Lab
+```bash
+git clone git@github.com:KRVPerera/sense.git
+```
+That is because we will be using the default `~/shared` folder in the IOT Lab. 
+
+## Setup
+Add below line to the `.bashrc ` file.
+```.bashrc
+source $HOME/sense/setup.sh
+```
+
+## Hello
+Now from within the sense project home folder. Just run `make hello`
+
+## No errors
+You are good to go for the project setup.
+
+## Have errors
+If you had trouble please follow this simple example given by FIT IOT LAB first to get an idea. Then you will understand your issue.
+https://www.iot-lab.info/learn/getting-started/microcontroller/ 
