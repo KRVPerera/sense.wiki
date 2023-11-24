@@ -1,0 +1,10 @@
+### TLDR;
+> [!TIP]
+> 1. Clone the repo ideally to the home folder in a SSH from end of the IOT test bed
+> 2. Run this command in the sense folder to get RIOT. `git submodule update --init`
+> 3. Change the site here (SENSE_SITE) in [setup_env.sh](https://github.com/KRVPerera/sense/blob/main/scripts/setup_env.sh#L4)
+> 4. Change the boarder router IP here (BORDER_ROUTER_IP) in [setup_env.sh](https://github.com/KRVPerera/sense/blob/4340af737ee8b608d5924ff08c33486e86bc59cc/scripts/setup_env.sh#L44) acording to [this document](https://www.iot-lab.info/legacy/tutorials/understand-ipv6-subnetting-on-the-fit-iot-lab-testbed/index.html)
+> 5. Run the command `make run_mini_project_1` from the sense home directory.
+> 6. If the default nodes are busy, change the initial node number here [setup_env.sh#L6](https://github.com/KRVPerera/sense/blob/160b42ab1d5b21e2ba4d8a635e8d0dd5b49d888c/scripts/setup_env.sh#L6C1-L6C45)
+
+
