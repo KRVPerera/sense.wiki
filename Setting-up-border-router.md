@@ -4,4 +4,4 @@ A border router is essential to connect to outside of the IOT Testbed. This RIOT
 
 ### Public IPv6
 
-Each of the IOT 
+IOT Test bed has several sites and  they have their own public IPv6 ranges. [IPv6 subnetting in IOT Test Bed](https://www.iot-lab.info/legacy/tutorials/understand-ipv6-subnetting-on-the-fit-iot-lab-testbed/index.html)
