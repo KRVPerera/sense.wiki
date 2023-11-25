@@ -9,6 +9,6 @@
 > Detailed explanation can be found in this [demo](https://youtu.be/Y-Kq7G6Sz5Q) video.
 
 If the explanation looks complex, first read these
-- https://github.com/KRVPerera/sense/wiki/Running-our-Hello-world-in-F-I-T-IOT%E2%80%90LAB
-- https://github.com/KRVPerera/sense/wiki/Setting-up-border-router
+- [Running our Hello world in F I T IOT‐LAB](https://github.com/KRVPerera/sense/wiki/Running-our-Hello-world-in-F-I-T-IOT%E2%80%90LAB)
+- [Setting up border router](https://github.com/KRVPerera/sense/wiki/Setting-up-border-router)
 
