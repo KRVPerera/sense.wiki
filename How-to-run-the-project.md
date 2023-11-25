@@ -2,6 +2,7 @@ Prerequisite:
 - [Running our Hello world in F I T IOT‐LAB](https://github.com/KRVPerera/sense/wiki/Running-our-Hello-world-in-F-I-T-IOT%E2%80%90LAB)
 - [Setting up border router](https://github.com/KRVPerera/sense/wiki/Setting-up-border-router)
 
+How:
 1. Clone the repo ideally to the home folder in a SSH from end of the IOT test bed
 2. Run this command in the sense folder to get RIOT. `git submodule update --init`
 3. Change the site here (SENSE_SITE) in [setup_env.sh](https://github.com/KRVPerera/sense/blob/main/scripts/setup_env.sh#L4)
