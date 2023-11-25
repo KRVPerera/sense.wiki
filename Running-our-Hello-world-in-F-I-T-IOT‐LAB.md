@@ -4,7 +4,7 @@
 > [!TIP]
 > 1. Clone the repo ideally to the home folder in a SSH from end of the IOT test bed
 > 2. `git submodule update --init`
-> 3. Change the site here in [setup_env.sh](https://github.com/KRVPerera/sense/blob/main/scripts/setup_env.sh#L4)
+> 3. Change the site `SENSE_SITE` here in [setup_env.sh](https://github.com/KRVPerera/sense/blob/main/scripts/setup_env.sh#L4)
 > 4. Run the command `make hello` from the sense home directory.
 > 5. If the default nodes are busy, change the initial node number here [setup_env.sh#L6](https://github.com/KRVPerera/sense/blob/160b42ab1d5b21e2ba4d8a635e8d0dd5b49d888c/scripts/setup_env.sh#L6C1-L6C45)
 
