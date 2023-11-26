@@ -1,3 +1,10 @@
+### More Details
+
+- Sensor Layer [docs/Sensor](https://github.com/KRVPerera/sense/blob/4340af737ee8b608d5924ff08c33486e86bc59cc/docs/SENSOR.md)
+- Networking Layer [docs/Network](https://github.com/KRVPerera/sense/blob/4340af737ee8b608d5924ff08c33486e86bc59cc/docs/NETWORK.md)
+- Server side (Data Layer) [docs/Server](https://github.com/KRVPerera/sense/blob/4340af737ee8b608d5924ff08c33486e86bc59cc/docs/SERVER.md)
+
+
 ### Prerequisite to understand clearly:
 - [Running our Hello world in F I T IOT‐LAB](https://github.com/KRVPerera/sense/wiki/Running-our-Hello-world-in-F-I-T-IOT%E2%80%90LAB)
 - [Setting up border router](https://github.com/KRVPerera/sense/wiki/Setting-up-border-router)
