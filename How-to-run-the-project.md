@@ -1,8 +1,8 @@
-Prerequisite:
+### Prerequisite to understand clearly:
 - [Running our Hello world in F I T IOT‐LAB](https://github.com/KRVPerera/sense/wiki/Running-our-Hello-world-in-F-I-T-IOT%E2%80%90LAB)
 - [Setting up border router](https://github.com/KRVPerera/sense/wiki/Setting-up-border-router)
 
-How:
+### How to setup and run testbed side:
 1. Clone the repo ideally to the home folder in a SSH from end of the IOT test bed
 2. If this is your first time you have to authenticated using `iotlab-auth` command
 3. Run this command in the sense folder to get RIOT. `git submodule update --init`
@@ -14,3 +14,7 @@ How:
 
 > [!TIP]
 > Detailed explanation can be found in this [demo](https://youtu.be/Y-Kq7G6Sz5Q) video.
+
+### How to setup the server:
+
+ Please refer to our detailed guide on server [docs/Server.](https://github.com/KRVPerera/sense/blob/4340af737ee8b608d5924ff08c33486e86bc59cc/docs/SERVER.md)
